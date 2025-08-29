@@ -1,16 +1,29 @@
-## Hi there 👋
+# 👋 Hi, I’m Syed Ahasan Zihan  
 
-<!--
-**zihan-datascience/zihan-datascience** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Aspiring **Data Analyst & Future Data Scientist**  
+🎓 BBA in Management Information Systems (MIS) | AUST  
+📊 Passionate about **Business Analytics, Data Science, and Technology Management**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Skills & Tools
+- **Data Analysis:** Excel (Advanced), SQL  
+- **Visualization:** Power BI, Tableau  
+- **Programming:** Python (pandas, numpy, matplotlib)  
+- **Business Tools:** MIS, Digital Marketing basics  
+
+---
+
+## 📂 Featured Projects
+- 📊 [Sales Dashboard in Excel](#)  
+- 📈 [Customer Survey Analysis in Power BI](#)  
+- 🤖 [Customer Churn Prediction using Python](#)  
+- 📝 [Final Year Thesis on Business Analytics](#)  
+
+---
+
+## 🌍 Connect with Me
+- 💼 [LinkedIn](https://www.linkedin.com/in/syedzihan/)  
+- 📧 Email: syedzihan.professional@gmail.com
+
+⭐ Always open to collaborations in **Analytics, Data Science, and Business IT**.
