@@ -1,8 +1,5 @@
-# 👋 Hi, I’m Syed Ahasan Zihan  
-
-🚀 Aspiring **Data Analyst & Future Data Scientist**  
-🎓 BBA in Management Information Systems (MIS) | AUST  
-📊 Passionate about **Business Analytics, Data Science, and Technology Management**
+<h1 align="center">Hi 👋, I'm Syed Ahasan Zihan</h1>
+<h3 align="center">🚀 Aspiring Data Analyst & Future Data Scientist 🎓 BBA in Management Information Systems (MIS) | AUST 📊 Passionate about Business Analytics, Data Science, and Technology Management</h3>
 
 ---
 
